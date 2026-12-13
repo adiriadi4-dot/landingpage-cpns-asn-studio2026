@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CPNS / ASN Studio 2026 — Akses Gratis &amp; PRO Edition</title>
+<style>
+  :root {
+    --navy-dark: #07192d;
+    --navy: #0f2c4e;
+    --navy-light: #1a4578;
+    --green-free: #10b981;
+    --green-dark: #047857;
+    --gold: #f59e0b;
+    --gold-dark: #d97706;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #0f172a;
+    --muted: #475569;
+    --border: #e2e8f0;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* NAVBAR */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(7, 25, 45, 0.96);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 14px 20px;
+  }
+  .nav-inner {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+  }
+  .nav-logo {
+    color: #fff;
+    font-weight: 800;
+    font-size: 1.15rem;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .nav-logo span {
+    background: var(--green-free);
+    color: #052e16;
+    font-size: 0.72rem;
+    padding: 2px 9px;
+    border-radius: 99px;
+    font-weight: 900;
+  }
+  .nav-links {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+  }
+  .nav-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 600;
+    transition: 0.2s;
+  }
+  .nav-links a:hover {
+    color: #34d399;
+  }
+  .nav-cta-free {
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: #ffffff !important;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: 800 !important;
+  }
+
+  /* BANNER GRATIS SUPER BESAR */
+  .mega-free-banner {
+    background: linear-gradient(135deg, #064e3b 0%, #047857 50%, #059669 100%);
+    color: #ffffff;
+    text-align: center;
+    padding: 26px 20px;
+    border-bottom: 3px solid #34d399;
+  }
+  .mega-free-tag {
+    display: inline-block;
+    background: #fef08a;
+    color: #713f12;
+    font-weight: 900;
+    font-size: 0.85rem;
+    padding: 5px 16px;
+    border-radius: 99px;
+    letter-spacing: 0.06em;
+    margin-bottom: 10px;
+  }
+  .mega-free-title {
+    font-size: 2.4rem;
+    font-weight: 900;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    text-shadow: 0 3px 12px rgba(0, 0, 0, 0.28);
+  }
+  .mega-free-sub {
+    font-size: 1.05rem;
+    color: #d1fae5;
+    max-width: 760px;
+    margin: 0 auto 18px;
+    font-weight: 600;
+  }
+  .btn-mega-free {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #fef08a;
+    color: #064e3b;
+    text-decoration: none;
+    font-size: 1.25rem;
+    font-weight: 900;
+    padding: 16px 34px;
+    border-radius: 14px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.32);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .btn-mega-free:hover {
+    transform: translateY(-3px) scale(1.01);
+    box-shadow: 0 16px 34px rgba(0, 0, 0, 0.4);
+  }
+
+  /* HERO SECTION */
+  .hero {
+    background: radial-gradient(circle at top right, #194578 0%, #091e36 55%, #051120 100%);
+    color: #fff;
+    padding: 60px 20px 68px;
+  }
+  .hero-grid {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 40px;
+    align-items: center;
+  }
+  .pill-top {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(16, 185, 129, 0.18);
+    border: 1px solid rgba(52, 211, 153, 0.45);
+    color: #6ee7b7;
+    padding: 6px 14px;
+    border-radius: 99px;
+    font-size: 0.82rem;
+    font-weight: 800;
+    margin-bottom: 16px;
+  }
+  .hero h1 {
+    font-size: 2.35rem;
+    line-height: 1.2;
+    font-weight: 900;
+    margin-bottom: 16px;
+    letter-spacing: -0.02em;
+  }
+  .hero h1 .green-text {
+    color: #34d399;
+  }
+  .hero p.lead {
+    font-size: 1.04rem;
+    color: #cbd5e1;
+    margin-bottom: 24px;
+    max-width: 600px;
+  }
+  .hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 26px;
+  }
+  .h-badge {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    padding: 7px 12px;
+    border-radius: 8px;
+    font-size: 0.82rem;
+    color: #f1f5f9;
+    font-weight: 600;
+  }
+  .cta-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: center;
+  }
+  .btn-primary-green {
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 15px 28px;
+    border-radius: 12px;
+    font-weight: 900;
+    font-size: 1.05rem;
+    box-shadow: 0 10px 25px rgba(16, 185, 129, 0.35);
+    transition: transform 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .btn-primary-green:hover {
+    transform: translateY(-2px);
+  }
+  .btn-secondary-gold {
+    background: linear-gradient(135deg, #fbbf24, #d97706);
+    color: #07192d;
+    text-decoration: none;
+    padding: 14px 22px;
+    border-radius: 12px;
+    font-weight: 800;
+    font-size: 0.94rem;
+    transition: 0.2s;
+  }
+  .btn-secondary-gold:hover {
+    opacity: 0.95;
+  }
+
+  /* HERO MOCKUP CARD */
+  .mockup-card {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 18px;
+    padding: 20px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
+  }
+  .mockup-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    margin-bottom: 14px;
+  }
+  .dots { display: flex; gap: 6px; }
+  .dots span { width: 10px; height: 10px; border-radius: 50%; background: #ef4444; }
+  .dots span:nth-child(2) { background: #f59e0b; }
+  .dots span:nth-child(3) { background: #10b981; }
+  .mockup-stat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .m-stat {
+    background: rgba(15, 44, 78, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 12px;
+    border-radius: 10px;
+  }
+  .m-stat small { color: #94a3b8; font-size: 0.74rem; display: block; }
+  .m-stat strong { color: #34d399; font-size: 1.15rem; }
+  .m-list {
+    list-style: none;
+    font-size: 0.84rem;
+    color: #e2e8f0;
+  }
+  .m-list li {
+    padding: 7px 10px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    margin-bottom: 7px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .m-tag {
+    background: #10b981;
+    color: #052e16;
+    font-weight: 800;
+    font-size: 0.68rem;
+    padding: 2px 7px;
+    border-radius: 4px;
+  }
+  .m-tag-pro {
+    background: #fbbf24;
+    color: #451a03;
+    font-weight: 800;
+    font-size: 0.68rem;
+    padding: 2px 7px;
+    border-radius: 4px;
+  }
+
+  /* DISCLAIMER STRIP */
+  .disclaimer-strip {
+    background: #fffbeb;
+    border-bottom: 1px solid #fde68a;
+    padding: 12px 20px;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #92400e;
+  }
+
+  /* SECTIONS */
+  section {
+    padding: 60px 20px;
+  }
+  .container {
+    max-width: 1140px;
+    margin: 0 auto;
+  }
+  .sec-header {
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto 40px;
+  }
+  .sec-kicker {
+    color: var(--green-dark);
+    font-weight: 800;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 8px;
+    display: block;
+  }
+  .sec-header h2 {
+    font-size: 1.95rem;
+    color: var(--navy-dark);
+    font-weight: 800;
+    margin-bottom: 12px;
+    line-height: 1.25;
+  }
+  .sec-header p {
+    color: var(--muted);
+    font-size: 1rem;
+  }
+
+  /* FEATURES 7 MODULES */
+  .features-bg {
+    background: #ffffff;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+  .feat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 22px;
+  }
+  .feat-card {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 26px;
+    transition: transform 0.2s, border-color 0.2s;
+  }
+  .feat-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--green-free);
+    background: #fff;
+    box-shadow: 0 12px 24px rgba(15, 44, 78, 0.08);
+  }
+  .feat-num {
+    display: inline-block;
+    background: var(--navy);
+    color: #34d399;
+    font-weight: 800;
+    font-size: 0.76rem;
+    padding: 4px 10px;
+    border-radius: 6px;
+    margin-bottom: 12px;
+  }
+  .feat-card h3 {
+    font-size: 1.15rem;
+    color: var(--navy-dark);
+    margin-bottom: 10px;
+  }
+  .feat-card p {
+    font-size: 0.9rem;
+    color: var(--muted);
+    margin-bottom: 14px;
+  }
+  .feat-bullets {
+    list-style: none;
+    font-size: 0.86rem;
+    color: #334155;
+  }
+  .feat-bullets li {
+    padding-left: 18px;
+    position: relative;
+    margin-bottom: 6px;
+  }
+  .feat-bullets li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--green-free);
+    font-weight: 900;
+  }
+
+  /* INTERACTIVE DEMO BOX */
+  .demo-box {
+    background: linear-gradient(135deg, #091e36, #133661);
+    color: #fff;
+    border-radius: 20px;
+    padding: 36px 28px;
+    box-shadow: 0 20px 40px rgba(7, 25, 45, 0.2);
+  }
+  .demo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+    margin-top: 24px;
+  }
+  .demo-panel {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 14px;
+    padding: 22px;
+  }
+  .demo-panel h3 {
+    font-size: 1.05rem;
+    color: #6ee7b7;
+    margin-bottom: 12px;
+  }
+  .demo-opt {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    padding: 9px 12px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    font-size: 0.85rem;
+  }
+  .demo-opt:hover { background: rgba(255, 255, 255, 0.18); }
+  .demo-opt.ok { background: #065f46; border-color: #10b981; }
+  .demo-opt.no { background: #7f1d1d; border-color: #ef4444; }
+
+  /* COMPARISON TABLE */
+  .table-wrap {
+    overflow-x: auto;
+    background: #fff;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 620px;
+  }
+  th, td {
+    padding: 15px 18px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.92rem;
+  }
+  th {
+    background: var(--navy-dark);
+    color: #fff;
+    font-weight: 700;
+  }
+  th.free-col {
+    background: var(--green-dark);
+    color: #fff;
+    text-align: center;
+  }
+  th.pro-col {
+    background: linear-gradient(135deg, #d97706, #b45309);
+    color: #fff;
+    text-align: center;
+  }
+  td.free-cell {
+    background: #ecfdf5;
+    font-weight: 700;
+    color: #065f46;
+    text-align: center;
+  }
+  td.pro-cell {
+    background: #fffbeb;
+    font-weight: 700;
+    color: #92400e;
+    text-align: center;
+  }
+
+  /* DUAL ACCESS CARDS (GRATIS BESAR + PRO) */
+  .cards-dual {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 26px;
+    max-width: 980px;
+    margin: 0 auto;
+  }
+  .access-card {
+    border-radius: 22px;
+    padding: 34px 28px;
+    text-align: center;
+    box-shadow: 0 20px 42px rgba(15, 23, 42, 0.08);
+  }
+  .access-card.free-box {
+    background: linear-gradient(180deg, #ffffff 0%, #ecfdf5 100%);
+    border: 3px solid #10b981;
+  }
+  .access-card.pro-box {
+    background: linear-gradient(180deg, #ffffff 0%, #fffbeb 100%);
+    border: 2px solid #f59e0b;
+  }
+  .big-free-badge {
+    display: inline-block;
+    background: #10b981;
+    color: #ffffff;
+    font-size: 1.55rem;
+    font-weight: 900;
+    padding: 8px 26px;
+    border-radius: 12px;
+    letter-spacing: 0.04em;
+    margin-bottom: 14px;
+    box-shadow: 0 6px 16px rgba(16, 185, 129, 0.3);
+  }
+  .pro-badge-pill {
+    display: inline-block;
+    background: var(--navy-dark);
+    color: #fbbf24;
+    font-size: 0.82rem;
+    font-weight: 800;
+    padding: 6px 16px;
+    border-radius: 99px;
+    margin-bottom: 14px;
+  }
+  .access-card h3 {
+    font-size: 1.45rem;
+    color: var(--navy-dark);
+    margin-bottom: 8px;
+  }
+  .access-list {
+    text-align: left;
+    list-style: none;
+    margin: 20px 0 26px;
+    display: grid;
+    gap: 9px;
+    font-size: 0.92rem;
+  }
+  .access-list li {
+    padding-left: 24px;
+    position: relative;
+  }
+  .access-list li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #059669;
+    font-weight: 900;
+  }
+
+  /* FAQ */
+  .faq-item {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-bottom: 12px;
+  }
+  .faq-item h4 {
+    font-size: 1rem;
+    color: var(--navy-dark);
+    margin-bottom: 6px;
+  }
+  .faq-item p {
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+
+  /* LEGAL & FOOTER */
+  .legal-box {
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    border-radius: 14px;
+    padding: 22px;
+    font-size: 0.86rem;
+    color: #334155;
+    margin-top: 32px;
+  }
+  footer {
+    background: var(--navy-dark);
+    color: #94a3b8;
+    text-align: center;
+    padding: 32px 20px;
+    font-size: 0.84rem;
+  }
+
+  @media (max-width: 860px) {
+    .mega-free-title { font-size: 1.75rem; }
+    .btn-mega-free { font-size: 1.05rem; padding: 14px 22px; }
+    .hero-grid { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 1.9rem; }
+    .nav-links { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">CPNS / ASN Studio 2026 <span>GRATIS</span></a>
+    <div class="nav-links">
+      <a href="#fitur">7 Modul Lengkap</a>
+      <a href="#demo">Coba Simulasi</a>
+      <a href="#perbandingan">Gratis vs PRO</a>
+      <a href="#faq">FAQ</a>
+      <a href="http://lynk.id/riadi401/qwo9v9w7wo49/checkout" target="_blank" rel="noopener" class="nav-cta-free">Akses Gratis Sekarang</a>
+    </div>
+  </div>
+</nav>
+
+<!-- BANNER GRATIS SUPER BESAR DI PALING ATAS -->
+<div class="mega-free-banner">
+  <div class="mega-free-tag">🎁 PENAWARAN TERBUKA UNTUK PELAMAR ASN 2026</div>
+  <div class="mega-free-title">100% GRATIS — AKSES GRATIS SEKARANG!</div>
+  <p class="mega-free-sub">
+    Dapatkan CPNS / ASN Studio 2026 (Edisi Gratis) tanpa bayar dan tanpa daftar rumit. Langsung jalankan dari peramban HP maupun laptop Anda!
+  </p>
+  <a href="http://lynk.id/riadi401/qwo9v9w7wo49/checkout" target="_blank" rel="noopener" class="btn-mega-free">
+    KLIK DI SINI UNTUK AKSES GRATIS &rarr;
+  </a>
+</div>
+
+<!-- HERO SECTION -->
+<header class="hero">
+  <div class="hero-grid">
+    <div>
+      <div class="pill-top">★ TOOLKIT BELAJAR &amp; GENERATOR BERKAS SELEKSI ASN 2026</div>
+      <h1>Persiapan Seleksi CPNS Lebih Rapi &amp; Terarah — <span class="green-text">Mulai Gratis Hari Ini!</span></h1>
+      <p class="lead">
+        Satu aplikasi web mandiri yang membantu Anda merapikan <strong>Surat Lamaran &amp; Pernyataan</strong>, <strong>Kompres Foto/Scan Berkas Lokal</strong>, <strong>Kalkulator Peluang &amp; Skor SKD–SKB</strong>, <strong>Latihan Soal Kisi-Kisi Terbaru</strong>, hingga <strong>Timer Microteaching</strong>.
+      </p>
+      <div class="hero-badges">
+        <span class="h-badge">📄 Generator Surat (.DOC) Rapi</span>
+        <span class="h-badge">🖼️ Kompres Berkas 100% Lokal</span>
+        <span class="h-badge">🧮 Kalkulator Skor &amp; Keketatan</span>
+        <span class="h-badge">📱 Jalan di HP &amp; Laptop</span>
+      </div>
+      <div class="cta-group">
+        <a href="http://lynk.id/riadi401/qwo9v9w7wo49/checkout" target="_blank" rel="noopener" class="btn-primary-green">
+          Ambil Edisi GRATIS Sekarang &rarr;
+        </a>
+        <a href="#fitur" class="btn-secondary-gold">Lihat Semua Fitur</a>
+      </div>
+    </div>
+
+    <!-- VISUAL PREVIEW CARD -->
+    <div class="mockup-card">
+      <div class="mockup-header">
+        <div class="dots"><span></span><span></span><span></span></div>
+        <span style="font-size:0.78rem;color:#6ee7b7;font-weight:700;">CPNS / ASN Studio 2026</span>
+      </div>
+      <div class="mockup-stat-grid">
+        <div class="m-stat">
+          <small>Biaya Akses Awal</small>
+          <strong>GRATIS (Rp 0)</strong>
+        </div>
+        <div class="m-stat">
+          <small>Perangkat</small>
+          <strong>HP &amp; Laptop</strong>
+        </div>
+      </div>
+      <ul class="m-list">
+        <li><span>1. Generator Surat Lamaran &amp; Pernyataan (.DOC)</span> <span class="m-tag">GRATIS</span></li>
+        <li><span>2. Kompres Foto &amp; Scan Lokal (Anti-TMS)</span> <span class="m-tag">GRATIS</span></li>
+        <li><span>3. Kalkulator Keketatan &amp; Integrasi SKD-SKB</span> <span class="m-tag">GRATIS</span></li>
+        <li><span>4. Flashcard &amp; Latihan Soal TWK–TIU–TKP–SKB</span> <span class="m-tag">GRATIS</span></li>
+        <li><span>5. Checklist Berkas &amp; Timer Microteaching</span> <span class="m-tag">GRATIS</span></li>
+        <li><span>6. Ekspor PDF Bersih + 1.200 Soal Acak + SKB AI</span> <span class="m-tag-pro">OPSI PRO</span></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<!-- DISCLAIMER BAR -->
+<div class="disclaimer-strip">
+  <strong>Pemberitahuan Penting:</strong> Aplikasi ini adalah <strong>alat bantu simulasi latihan mandiri, perhitungan skor, dan penyusunan draf dokumen</strong>—bukan portal resmi BKN/instansi pemerintah maupun jaminan kelulusan.
+</div>
+
+<!-- 7 MODULES -->
+<section id="fitur" class="features-bg">
+  <div class="container">
+    <div class="sec-header">
+      <span class="sec-kicker">Penjelasan Lengkap Fitur Aplikasi</span>
+      <h2>7 Modul Persiapan Seleksi ASN dalam Satu Aplikasi Web</h2>
+      <p>Cukup buka aplikasi di peramban HP atau laptop Anda—ringan, cepat, tanpa instalasi rumit, dan langsung siap dipakai.</p>
+    </div>
+
+    <div class="feat-grid">
+      <div class="feat-card">
+        <span class="feat-num">MODUL 01</span>
+        <h3>Berkas Anti-TMS &amp; Kompres Lokal</h3>
+        <p>Susun dan rapikan kebutuhan berkas administrasi secara mandiri tanpa khawatir data pribadi bocor.</p>
+        <ul class="feat-bullets">
+          <li><strong>Generator Surat Lamaran &amp; Pernyataan (.DOC):</strong> Format Times New Roman 12pt rapi siap dibuka dan diedit di Microsoft Word / WPS Office (tersedia kuota unduhan gratis + bonus kuota sponsor; versi PRO mendukung ekspor PDF &amp; Word bersih tanpa catatan kaki).</li>
+          <li><strong>Kompres Foto &amp; Scan 100% Lokal:</strong> Perkecil pasfoto latar merah, KTP, atau scan berkas ke batas 200 KB, 500 KB, atau 800 KB langsung di peramban tanpa unggah ke server.</li>
+          <li><strong>Checklist Verifikasi Berkas:</strong> Daftar periksa kelengkapan administrasi tersimpan otomatis.</li>
+        </ul>
+      </div>
+
+      <div class="feat-card">
+        <span class="feat-num">MODUL 02</span>
+        <h3>Kalkulator Peluang &amp; Simulasi Skor Integrasi</h3>
+        <p>Ukur posisi persaingan formasi dan proyeksikan kombinasi nilai akhir SKD + SKB Anda.</p>
+        <ul class="feat-bullets">
+          <li><strong>Rasio Keketatan Formasi:</strong> Menghitung peluang lolos ke SKB berdasarkan aturan 3x kuota formasi.</li>
+          <li><strong>Simulasi Nilai Akhir:</strong> Menghitung bobot SKD (40%) + SKB (60%) sekaligus mengecek pemenuhan ambang batas umum (TWK &ge; 65, TIU &ge; 80, TKP &ge; 166).</li>
+        </ul>
+      </div>
+
+      <div class="feat-card">
+        <span class="feat-num">MODUL 03</span>
+        <h3>Pelatih TWK &amp; Flashcard Penalaran</h3>
+        <p>Asah ketajaman analisis kasus kebangsaan dengan metode kartu kilas dan latihan soal studi kasus.</p>
+        <ul class="feat-bullets">
+          <li><strong>Flashcard Studi Kasus:</strong> Latihan cepat pemahaman konsep Empat Konsensus Kebangsaan, Integritas, dan Bela Negara.</li>
+          <li><strong>Soal TWK Penalaran:</strong> Mencakup Pancasila, UUD NRI 1945, NKRI, Bhinneka Tunggal Ika, hingga Bahasa Indonesia (EYD V &amp; kalimat efektif).</li>
+        </ul>
+      </div>
+
+      <div class="feat-card">
+        <span class="feat-num">MODUL 04</span>
+        <h3>Latihan TIU Kisi-Kisi Terbaru</h3>
+        <p>Latih kecepatan logika verbal, numerik, dan figural sesuai pola soal terbaru.</p>
+        <ul class="feat-bullets">
+          <li><strong>Verbal:</strong> Penalaran Induktif, Silogisme, dan Penalaran Analitis.</li>
+          <li><strong>Numerik:</strong> Deret angka, soal cerita perbandingan, serta Perbandingan Kuantitatif.</li>
+          <li><strong>Figural:</strong> Penalaran matriks 3x3 dan rotasi arah bentuk.</li>
+        </ul>
+      </div>
+
+      <div class="feat-card">
+        <span class="feat-num">MODUL 05</span>
+        <h3>Latihan TKP Sistem Skor 1–5</h3>
+        <p>Pelajari cara memilih opsi bernilai maksimal (5 poin) pada berbagai dilema kerja ASN.</p>
+        <ul class="feat-bullets">
+          <li>Mencakup aspek utama: <strong>Adaptasi Teknologi Informasi dan Komunikasi</strong>, Pelayanan Publik, Jejaring Kerja, Sosial Budaya, Profesionalisme, dan Anti-Radikalisme.</li>
+          <li>Dilengkapi pembahasan alasan mengapa sebuah opsi mendapat skor tertinggi.</li>
+        </ul>
+      </div>
+
+      <div class="feat-card">
+        <span class="feat-num">MODUL 06</span>
+        <h3>Latihan SKB Profesi (+ Opsi AI di PRO)</h3>
+        <p>Persiapkan kompetensi bidang sesuai rumpun jabatan yang Anda lamar.</p>
+        <ul class="feat-bullets">
+          <li>Bank soal bawaan untuk <strong>Tenaga Pendidik/Guru</strong>, <strong>Teknis &amp; Administrasi Pemerintahan</strong>, dan <strong>Tenaga Kesehatan</strong>.</li>
+          <li>Pada edisi PRO tersedia tambahan <strong>AI Generator Soal SKB</strong> untuk membuat soal kustom sesuai kisi-kisi jabatan Anda.</li>
+        </ul>
+      </div>
+
+      <div class="feat-card">
+        <span class="feat-num">MODUL 07</span>
+        <h3>Wawancara BerAKHLAK &amp; Timer Microteaching</h3>
+        <p>Lengkapi kesiapan mental hingga tahap seleksi praktik dan wawancara.</p>
+        <ul class="feat-bullets">
+          <li><strong>Timer Microteaching:</strong> Pengatur waktu 7, 10, atau 15 menit dengan alarm peringatan sisa 2 menit terakhir.</li>
+          <li><strong>Panduan Wawancara BerAKHLAK:</strong> Struktur jawaban metode STAR untuk pertanyaan umum wawancara ASN.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIVE MINI DEMO -->
+<section id="demo">
+  <div class="container">
+    <div class="demo-box">
+      <div style="text-align:center;max-width:680px;margin:0 auto;">
+        <span style="color:#6ee7b7;font-weight:800;font-size:0.8rem;letter-spacing:0.08em;">PRATINJAU INTERAKTIF</span>
+        <h2 style="font-size:1.75rem;margin:6px 0 10px;">Coba Langsung Cuplikan Fitur Aplikasi</h2>
+        <p style="color:#cbd5e1;font-size:0.92rem;">Uji contoh soal penalaran di bawah ini atau simulasikan peluang SKB formasi Anda.</p>
+      </div>
+
+      <div class="demo-grid">
+        <div class="demo-panel">
+          <h3>Contoh Soal TWK Penalaran</h3>
+          <p style="font-size:0.86rem;color:#e2e8f0;margin-bottom:12px;">
+            Cermati kalimat: <em>"Untuk meningkatkan mutu layanan, maka setiap unit wajib memperbarui SOP."</em> Perbaikan agar baku adalah...
+          </p>
+          <button class="demo-opt" onclick="checkMiniQuiz(this, true)">A. Menghilangkan kata "maka" setelah anak kalimat tujuan</button>
+          <button class="demo-opt" onclick="checkMiniQuiz(this, false)">B. Mengganti kata "wajib" menjadi "harus wajib"</button>
+          <button class="demo-opt" onclick="checkMiniQuiz(this, false)">C. Menambahkan kata "adalah" sebelum "wajib"</button>
+          <div id="miniQuizMsg" style="font-size:0.82rem;margin-top:8px;color:#fde68a;"></div>
+        </div>
+
+        <div class="demo-panel">
+          <h3>Simulasi Cepat Peluang Lolos SKB (3x Kuota)</h3>
+          <label style="font-size:0.8rem;color:#cbd5e1;display:block;margin-bottom:4px;">Jumlah Kuota Formasi:</label>
+          <input type="number" id="demoKuota" value="4" min="1" style="width:100%;padding:8px;border-radius:8px;border:none;margin-bottom:10px;">
+          <label style="font-size:0.8rem;color:#cbd5e1;display:block;margin-bottom:4px;">Estimasi Pelamar Memenuhi Syarat:</label>
+          <input type="number" id="demoPelamar" value="96" min="1" style="width:100%;padding:8px;border-radius:8px;border:none;margin-bottom:12px;">
+          <button onclick="calcMiniDemo()" style="background:#10b981;color:#fff;border:none;padding:9px 14px;border-radius:8px;font-weight:800;cursor:pointer;width:100%;">Hitung Rasio &amp; Kuota SKB</button>
+          <div id="miniCalcOut" style="font-size:0.84rem;margin-top:10px;color:#a7f3d0;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON TABLE -->
+<section id="perbandingan">
+  <div class="container">
+    <div class="sec-header">
+      <span class="sec-kicker">Pilihan Akses</span>
+      <h2>Perbandingan Edisi Gratis vs PRO Edition</h2>
+      <p>Mulai dari Edisi Gratis sekarang, atau pilih Versi PRO jika membutuhkan fitur lengkap tanpa batas.</p>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Fitur &amp; Fasilitas</th>
+            <th class="free-col">EDISI GRATIS</th>
+            <th class="pro-col">PRO EDITION</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Kompres Foto &amp; Scan Dokumen 100% Lokal di Peramban</td>
+            <td class="free-cell">✔ Gratis Tanpa Batas</td>
+            <td class="pro-cell">✔ Tanpa Batas</td>
+          </tr>
+          <tr>
+            <td>Kalkulator Keketatan Formasi &amp; Integrasi Skor SKD–SKB</td>
+            <td class="free-cell">✔ Gratis Tanpa Batas</td>
+            <td class="pro-cell">✔ Tanpa Batas</td>
+          </tr>
+          <tr>
+            <td>Ekspor Surat Lamaran &amp; Pernyataan ke <strong>Word (.DOC)</strong></td>
+            <td class="free-cell">✔ Gratis (Kuota + Bonus Sponsor)</td>
+            <td class="pro-cell">✔ Tanpa Batas &amp; Tanpa Catatan Kaki</td>
+          </tr>
+          <tr>
+            <td>Ekspor Surat Resmi ke <strong>PDF (.PDF) A4 Siap Cetak</strong></td>
+            <td style="text-align:center;">—</td>
+            <td class="pro-cell">✔ Tersedia (Layout Presisi)</td>
+          </tr>
+          <tr>
+            <td>Bank Soal Latihan TWK, TIU &amp; TKP</td>
+            <td class="free-cell">✔ Soal Contoh &amp; Flashcard</td>
+            <td class="pro-cell">✔ 1.200+ Soal Acak (Paket 25 &amp; 50 Soal)</td>
+          </tr>
+          <tr>
+            <td>AI Generator Soal SKB + Simulasi CAT SKD</td>
+            <td style="text-align:center;">—</td>
+            <td class="pro-cell">✔ Tersedia Lengkap</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- DUAL ACCESS BOXES -->
+<section id="akses" style="background:#ffffff;border-top:1px solid var(--border);">
+  <div class="container">
+    <div class="sec-header">
+      <span class="sec-kicker">Mulai Sekarang</span>
+      <h2>Pilih Akses yang Paling Sesuai untuk Anda</h2>
+    </div>
+
+    <div class="cards-dual">
+      <!-- KARTU GRATIS SUPER JELAS -->
+      <div class="access-card free-box">
+        <div class="big-free-badge">100% GRATIS</div>
+        <h3>CPNS / ASN Studio 2026 — Edisi Gratis</h3>
+        <p style="color:var(--muted);font-size:0.92rem;">Akses langsung tanpa biaya untuk mulai merapikan berkas dan berlatih kisi-kisi dasar.</p>
+
+        <ul class="access-list">
+          <li><strong>Akses Gratis:</strong> Langsung buka di HP &amp; laptop tanpa bayar.</li>
+          <li><strong>Generator Surat (.DOC):</strong> Format rapi siap edit di Word/WPS.</li>
+          <li><strong>Kompres Foto &amp; Scan Lokal:</strong> Aman tanpa unggah ke server.</li>
+          <li><strong>Kalkulator Skor, Flashcard TWK, Latihan Soal &amp; Timer Microteaching.</strong></li>
+        </ul>
+
+        <a href="http://lynk.id/riadi401/qwo9v9w7wo49/checkout" target="_blank" rel="noopener" class="btn-primary-green" style="width:100%;justify-content:center;font-size:1.1rem;padding:16px 22px;">
+          AKSES GRATIS SEKARANG &rarr;
+        </a>
+      </div>
+
+      <!-- KARTU PRO EDITION -->
+      <div class="access-card pro-box">
+        <div class="pro-badge-pill">PAKET LENGKAP TANPA BATAS</div>
+        <h3>CPNS / ASN Studio 2026 — PRO Edition</h3>
+        <p style="color:var(--muted);font-size:0.92rem;">Untuk pelamar yang menginginkan dokumen PDF &amp; Word bersih tanpa catatan kaki serta 1.200+ bank soal acak.</p>
+
+        <ul class="access-list">
+          <li><strong>PDF (.PDF) &amp; Word (.DOC) Bersih:</strong> Tanpa watermark &amp; tanpa catatan kaki.</li>
+          <li><strong>1.200+ Bank Soal Acak (TWK, TIU, TKP):</strong> Paket 25 &amp; 50 soal acak tiap dibuka.</li>
+          <li><strong>AI Generator Soal SKB:</strong> Buat soal SKB otomatis sesuai formasi.</li>
+          <li><strong>Akses Simulasi CAT SKD + Bebas Iklan Selamanya.</strong></li>
+        </ul>
+
+        <a href="https://winme.id/jayaraya1/cpns-asn-studio-2026-pro-edition" target="_blank" rel="noopener" class="btn-secondary-gold" style="display:inline-flex;width:100%;justify-content:center;font-size:1.05rem;padding:16px 22px;">
+          Lihat Versi PRO Edition &rarr;
+        </a>
+      </div>
+    </div>
+
+    <!-- FAQ -->
+    <div id="faq" style="max-width:820px;margin:56px auto 0;">
+      <div class="sec-header" style="margin-bottom:28px;">
+        <span class="sec-kicker">Pertanyaan Umum (FAQ)</span>
+        <h2 style="font-size:1.65rem;">Hal yang Sering Ditanyakan</h2>
+      </div>
+
+      <div class="faq-item">
+        <h4>1. Apakah Edisi Gratis benar-benar bisa diakses tanpa bayar?</h4>
+        <p>Ya, 100% gratis. Anda cukup klik tombol <strong>AKSES GRATIS SEKARANG</strong> untuk mendapatkan akses aplikasi dan langsung menjalankannya di peramban HP maupun laptop.</p>
+      </div>
+
+      <div class="faq-item">
+        <h4>2. Apakah data KTP, foto, dan biodata surat saya aman?</h4>
+        <p>Sangat aman. Proses kompresi gambar serta pembuatan dokumen berjalan secara lokal di peramban perangkat Anda dan tidak pernah dikirim ke server pihak ketiga.</p>
+      </div>
+
+      <div class="faq-item">
+        <h4>3. Apakah aplikasi ini resmi dari BKN atau instansi pemerintah?</h4>
+        <p>Bukan. CPNS / ASN Studio 2026 adalah alat bantu belajar mandiri, simulasi latihan soal, perhitungan skor, dan penyusunan draf administrasi yang dibuat oleh pengembang independen untuk membantu persiapan peserta.</p>
+      </div>
+    </div>
+
+    <!-- LEGAL DISCLAIMER -->
+    <div class="legal-box" style="max-width:820px;margin:28px auto 0;">
+      <strong>Disclaimer &amp; Ketentuan Penggunaan:</strong><br>
+      CPNS / ASN Studio 2026 merupakan produk perangkat lunak edukasi dan alat bantu produktivitas mandiri. Aplikasi ini <strong>tidak berafiliasi dengan Badan Kepegawaian Negara (BKN), Kementerian PANRB, maupun instansi pemerintah mana pun</strong>. Seluruh soal latihan, simulasi perhitungan skor, dan templat dokumen disusun sebagai sarana latihan dan referensi persiapan; pengguna tetap wajib menyesuaikan format akhir dokumen dengan pengumuman resmi instansi tujuan masing-masing.
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p style="color:#fff;font-weight:700;margin-bottom:6px;">CPNS / ASN Studio 2026 — Akses Gratis &amp; PRO Edition</p>
+  <p>Alat Bantu Simulasi Belajar Mandiri &amp; Persiapan Berkas Seleksi ASN &bull; Bukan Portal Resmi Pemerintah</p>
+</footer>
+
+<script>
+  function checkMiniQuiz(btn, isCorrect) {
+    const parent = btn.parentElement;
+    parent.querySelectorAll('.demo-opt').forEach(b => {
+      b.disabled = true;
+    });
+    btn.classList.add(isCorrect ? 'ok' : 'no');
+    document.getElementById('miniQuizMsg').textContent = isCorrect
+      ? 'Tepat! Konjungsi keterangan tujuan ("Untuk...") tidak boleh diikuti kata "maka" pada induk kalimat.'
+      : 'Kurang tepat. Jawaban yang benar adalah A: hilangkan kata "maka" agar struktur kalimat baku.';
+  }
+
+  function calcMiniDemo() {
+    const kuota = Math.max(1, parseInt(document.getElementById('demoKuota').value || '1', 10));
+    const pelamar = Math.max(1, parseInt(document.getElementById('demoPelamar').value || '1', 10));
+    const tiket = kuota * 3;
+    const rasio = (pelamar / kuota).toFixed(1);
+    const persen = Math.min(100, ((tiket / pelamar) * 100)).toFixed(1);
+    document.getElementById('miniCalcOut').innerHTML =
+      `Rasio Keketatan <strong>1 : ${rasio}</strong> &bull; Lolos ke SKB: <strong>${tiket} peserta</strong> (estimasi peluang <strong>${persen}%</strong>).`;
+  }
+</script>
+</body>
+</html>
